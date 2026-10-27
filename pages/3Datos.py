@@ -2,7 +2,10 @@ import streamlit as st
 import pandas as pd
 import sweetviz as sv
 
-Anio = [2025, 2024, 2023, 2022]
+from Inicio import ListaAnios
+
+#Anio = [2025, 2024, 2023, 2022]
+Anio = ListaAnios
 
 st.set_page_config(page_title='Censo Bovino - Datos',
                 page_icon=':ox:',

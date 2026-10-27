@@ -32,3 +32,5 @@ st.write('Proporciona una visión resumida de los Censos realizados al hato bovi
         'Comparativa entre años.\n'
         '- Seleccione los años para los que quiere ver un analisis comparativo.\n'
         '- Seleccione las caracteristicas que quiere comparar.\n')
+
+ListaAnios = [2025, 2024, 2023, 2022]
