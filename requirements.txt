@@ -1,5 +1,5 @@
 streamlit
-plotly
+plotly<7
 openpyxl
 sweetviz
 ipywidgets>=7.0.0
